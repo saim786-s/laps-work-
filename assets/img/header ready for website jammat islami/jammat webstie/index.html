@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>جماعت اسلامی</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.tailwindcss.com"></script> 
+  
+  <style>
+    body {
+      background-color: rgba(128, 128, 128, 0.471);
+    }
+    .urdu-font {
+      font-family: 'Noto Nastaliq Urdu', serif;
+    }
+  </style>
+</head>
+<body>
+  <header class="bg-white shadow-md ">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex justify-between items-center py-4" dir="rtl">
+        
+        
+        <div class="text-right">
+          <h1 class="text-3xl pb-2 sm:text-4xl text-gray-800 urdu-font">
+            جماعت اسلامی
+          </h1>
+        </div>
+        <div class="flex items-center  gap-6 lg:gap-10">
+          
+          <nav class=" md:flex gap-6 lg:gap-10 text-gray-600 urdu-font">
+            <a href="#" class="p-2 hover:bg-blue-100 rounded hover:text-yellow-600 transition duration-150">صفحہ اول</a>
+            <a href="#" class="p-2 hover:bg-blue-100 rounded hover:text-yellow-600 transition duration-150">تعارف</a>
+            <a href="#" class="p-2 hover:bg-blue-100 rounded hover:text-yellow-600 transition duration-150">قیادت</a>
+            <a href="#" class="p-2 hover:bg-blue-100 rounded hover:text-yellow-600 transition duration-150">خبریں</a>
+            <a href="#" class="p-2 hover:bg-blue-100 rounded hover:text-yellow-600 transition duration-150">رابطہ</a>
+          </nav>
+        </div>
+        
+        <div class="md:hidden">
+          <button id="mobile-menu-button" type="button" class="text-gray-600 hover:text-gray-800 focus:outline-none focus:ring-2 focus:ring-gray-500 rounded-md p-2">
+            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+            </svg>
+          </button>
+        </div>
+        
+      </div>
+      
+      <div id="mobile-menu" class="hidden md:hidden py-2" dir="rtl">
+        <nav class="flex flex-col text-gray-700 urdu-font space-y-2">
+          <a href="#" class="block text-right px-3 py-2 rounded-md text-base font-medium hover:bg-blue-100 hover:text-yellow-600 transition duration-150">صفحہ اول</a>
+          <a href="#" class="block text-right px-3 py-2 rounded-md text-base font-medium hover:bg-blue-100 hover:text-yellow-600 transition duration-150">تعارف</a>
+          <a href="#" class="block text-right px-3 py-2 rounded-md text-base font-medium hover:bg-blue-100 hover:text-yellow-600 transition duration-150">قیادت</a>
+          <a href="#" class="block text-right px-3 py-2 rounded-md text-base font-medium hover:bg-blue-100 hover:text-yellow-600 transition duration-150">خبریں</a>
+          <a href="#" class="block text-right px-3 py-2 rounded-md text-base font-medium hover:bg-blue-100 hover:text-yellow-600 transition duration-150">رابطہ</a>
+        </nav>
+      </div>
+      
+    </div>
+  </header>
+  
+  <script>
+    // Simple JavaScript to toggle the mobile menu
+    const button = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+
+    button.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
